@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mémoire d'Afrique — Mode & Artisanat Africain d'Exception</title>
-<meta name="description" content="Découvrez Mémoire d'Afrique, maison de mode et d'artisanat africain d'exception. Pièces rares, collections exclusives, boubous brodés, masques, robes kente et bijoux berbères.">
+<meta name="description" content="Découvrez Mémoire d'Afrique, maison de mode et d'artisanat africain d'exception. Pièces rares, collections exclusives, boubous brodés, masques, robes kanté et bijoux berbères.">
 <meta name="keywords" content="mode africaine, artisanat afrique, boubou brodé, robe kente, masque baoulé, bijoux berbères, Niger, luxe africain, Niamey">
 <meta name="author" content="Mémoire d'Afrique">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://memoire-afrique-phi.vercel.app/">
 <!-- Open Graph -->
 <meta property="og:title" content="Mémoire d'Afrique — Mode & Artisanat d'Exception">
-<meta property="og:description" content="Une maison de luxe africaine internationale. Pièces rares façonnées par des artisans des quatre coins de l'Afrique.">
+<meta property="og:description" content="Une maison africaine ouverte sur le monde : l'élégance artisanale, pour tous les jours et les grandes occasions. Pièces façonnées par des artisans des quatre coins de l'Afrique.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://memoire-afrique-phi.vercel.app/">
 <meta property="og:locale" content="fr_FR">
@@ -27,7 +27,7 @@
 <meta name="twitter:image" content="https://memoire-afrique-phi.vercel.app/Couverture Mode Femme.png">
 <!-- PWA -->
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#0a0806">
+<meta name="theme-color" content="#f2ece2">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Mémoire d'Afrique">
@@ -195,6 +195,34 @@ section{padding:7rem 5%}
 .po{font-size:.55rem;letter-spacing:.13em;text-transform:uppercase;color:rgba(201,169,110,.55);margin-bottom:.45rem}
 .pp{font-size:.82rem;font-weight:300;color:var(--or)}
 
+/* ─── BIENTÔT DISPONIBLE ─── */
+#bientot{background:var(--noir)}
+.soongrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem}
+.sooncard{border:1px solid rgba(201,169,110,.35);padding:1.8rem 1.6rem;background:rgba(201,169,110,.06)}
+.sooncard .bk{display:inline-block}
+.sooncard h3{font-family:var(--fd);font-size:1.35rem;font-weight:400;font-style:italic;color:var(--ivoire);margin:1.1rem 0 .5rem;line-height:1.2}
+.sooncard p{font-size:.76rem;line-height:1.7;color:var(--ivoire);opacity:.72}
+body.light .sooncard .bk{color:#1a0f07}
+/* mode clair : textes ivoire / dorés pâles rendus lisibles (hors fonds sombres) */
+body.light :is([style*="color:rgba(250,246,240"],[style*="color: rgba(250, 246, 240"]):not(#ship-banner,#ship-banner *,.pi *,#article-modal *,#loader *,#lightbox *,[id^="df"] *,.df-slide *){color:rgba(26,15,7,.68)!important}
+body.light section:not(#gallery) [style*="color:rgba(201,169,110"]:not(button):not(#ship-banner,#ship-banner *,.pi *,#article-modal *,#loader *,#lightbox *,[id^="df"] *,.df-slide *){color:#86662c!important}
+body.light :is(.lu,.ldesc,.arti-bio,#cat-count,.mnav-close){color:rgba(26,15,7,.68)}
+body.light :is(.arti-country,.arti-craft,.af-label,.lcount,.ltagline){color:#86662c}
+body.light .lk-tip-name,body.light .pay.ft{color:#2d1a0e}
+body.light :is(#article-modal,#nl-modal,#hero){--ivoire:#faf6f0}
+body.light #nl-modal :is(p,div){color:#e8dcc8!important}
+body.light #hero .hsub,body.light #hero .hscroll span{color:rgba(250,246,240,.75)!important}
+body.light section div[style*="background:#0a0806;padding:2rem 1rem"] div[style]:not(#x#y#z){color:#c9a96e!important}
+body.light .lk-tip .lk-tip-name{color:#2d1a0e!important}
+body.light :is(.sla,.insta-post-likes,.pc2,.ctl,.lclose,.qvcl,.cbcl,.adscl,.agd,.aml){color:rgba(26,15,7,.68)}
+body.light .fbot span{color:rgba(26,15,7,.62)!important}
+body.light :is(.arti-years,.flb,.insta-handle,.flogo,.aid2,.pay-step,.pay-method-sub,.pay-method-local,.ls,.llab,.pwt,.cbst,.sug,.aa,#adv-toggle){color:#86662c}
+body.light :is(#payModal,#cart,#lform,#adv-filters) :is([style*="color:rgba(201,169,110"],[style*="color: rgba(201, 169, 110"]){color:#86662c!important}
+@media(max-width:1250px){.ni[aria-label="Panier"]{order:-2}.ni.nmob{order:-1}}
+.pgrid:not(.sorted) .pc[data-rank="-4"]{order:-4}
+.pgrid:not(.sorted) .pc[data-rank="-3"]{order:-3}
+.pgrid:not(.sorted) .pc[data-rank="-2"]{order:-2}
+.pgrid:not(.sorted) .pc[data-rank="-1"]{order:-1}
 /* ─── GALERIE ─────────────────────────────────── */
 .gg{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:repeat(3,180px);gap:3px;margin-top:3rem}
 .gi{overflow:hidden;position:relative;cursor:pointer;background:var(--cacao)}
@@ -1223,7 +1251,7 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
 .pay-footer .bs{padding:.9rem 1.4rem;font-size:.6rem;letter-spacing:.18em}
 </style>
 </head>
-<body>
+<body class="light">
 
 <!-- BANDEAU PROMO -->
 <div id="promo-banner" style="background:linear-gradient(90deg,var(--cacao),#3d1f0a,var(--cacao));border-bottom:1px solid rgba(201,169,110,.2);padding:.45rem 1rem;text-align:center;position:relative;z-index:200;display:flex;align-items:center;justify-content:center;gap:1.2rem;flex-wrap:wrap">
@@ -1292,8 +1320,8 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
     <button class="ni" onclick="openLogin()" aria-label="Connexion" title="Connexion"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
     <!-- Admin : clé -->
     <button class="ni" id="admin-btn" onclick="openAdmin()" aria-label="Administration" title="Admin" style="display:none"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><line x1="6" y1="9" x2="6" y2="21"/></svg></button>
-    <!-- Panier : sac -->
-    <button class="ni" onclick="openCart()" aria-label="Panier" title="Panier" style="position:relative"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cbadge" id="cc" aria-label="2 articles">2</span></button>
+    <!-- Panier : caddie -->
+    <button class="ni" onclick="openCart()" aria-label="Panier" title="Panier" style="position:relative"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg><span class="cbadge" id="cc" aria-label="2 articles">2</span></button>
     <!-- Menu mobile : hamburger -->
     <button class="ni nmob" onclick="openMNav()" aria-label="Menu"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
     <div class="ntoggle">
@@ -1491,9 +1519,9 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
     <button onclick="resetAdvFilters()" style="font-size:.5rem;letter-spacing:.12em;text-transform:uppercase;background:none;border:none;color:rgba(201,169,110,.4);cursor:pointer;font-family:var(--fb);padding:.3rem 0;text-decoration:underline;text-underline-offset:3px;align-self:flex-end">Réinitialiser</button>
   </div>
   <div class="pgrid rv">
-    <article class="pc" onclick="openPDP(0)" data-cat="mode-femme rare" data-price="285000" data-mat="soie coton" aria-label="Boubou Brodé d'Or — 285 000 FCFA">
+    <article class="pc" onclick="openPDP(0)" data-cat="mode-homme rare" data-price="285000" data-mat="soie coton" aria-label="Boubou Brodé d'Or — 285 000 FCFA">
       <div class="pi" style="background:linear-gradient(160deg,#2d1a0e,#1a0f07)">
-        <img src="Boubou brodé doré.png" alt="Boubou Brodé d'Or — Dakar, Sénégal" loading="lazy">
+        <img src="Boubou brodé doré.png" alt="Boubou Brodé d'Or" loading="lazy">
         <div class="pbrow"><span class="bk br">Rare</span></div>
         <div class="pact">
           <button class="pwl" onclick="event.stopPropagation();wl(this)" aria-label="Ajouter à la wishlist">♡</button>
@@ -1501,12 +1529,11 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
         </div>
       </div>
       <div class="pn">Boubou Brodé d'Or</div>
-      <div class="po">Dakar, Sénégal</div>
       <div class="pp">285 000 FCFA</div>
     </article>
     <article class="pc" onclick="openPDP(1)" data-cat="artisanat" data-price="420000" data-mat="bois bronze" aria-label="Masque Sculpté Baoulé — 420 000 FCFA">
       <div class="pi" style="background:linear-gradient(160deg,#1a1a2e,#0d0d1a)">
-        <img src="Masque Baoulé sculpé.png" alt="Masque Sculpté Baoulé — Abidjan, Côte d'Ivoire" loading="lazy">
+        <img src="Masque Baoulé sculpé.png" alt="Masque Sculpté Baoulé" loading="lazy">
         <div class="pbrow"><span class="bk bn">Nouveau</span></div>
         <div class="pact">
           <button class="pwl" onclick="event.stopPropagation();wl(this)" aria-label="Ajouter à la wishlist">♡</button>
@@ -1514,25 +1541,23 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
         </div>
       </div>
       <div class="pn">Masque Sculpté Baoulé</div>
-      <div class="po">Abidjan, Côte d'Ivoire</div>
       <div class="pp">420 000 FCFA</div>
     </article>
-    <article class="pc" onclick="openPDP(2)" data-cat="mode-femme rare" data-price="195000" data-mat="soie coton" aria-label="Robe Kente Royale — 195 000 FCFA">
+    <article class="pc" data-rank="-4" onclick="openPDP(2)" data-cat="mode-femme rare" data-price="195000" data-mat="soie coton" aria-label="Robe Kanté Royale — 195 000 FCFA">
       <div class="pi" style="background:linear-gradient(160deg,#2e1a1a,#1a0d0d)">
-        <img src="Robe Kenté Royale.png" alt="Robe Kente Royale — Accra, Ghana" loading="lazy">
+        <img src="Robe Kenté Royale.png" alt="Robe Kanté Royale" loading="lazy">
         <div class="pbrow"><span class="bk br">Rare</span></div>
         <div class="pact">
           <button class="pwl" onclick="event.stopPropagation();wl(this)" aria-label="Ajouter à la wishlist">♡</button>
           <button class="pqv" onclick="event.stopPropagation();openQV(2)">Vue rapide</button>
         </div>
       </div>
-      <div class="pn">Robe Kente Royale</div>
-      <div class="po">Accra, Ghana</div>
+      <div class="pn">Robe Kanté Royale</div>
       <div class="pp">195 000 FCFA</div>
     </article>
-    <article class="pc" onclick="openPDP(3)" data-cat="accessoires" data-price="145000" data-mat="argent" aria-label="Parure Berbère Argent — 145 000 FCFA">
+    <article class="pc" data-rank="-2" onclick="openPDP(3)" data-cat="accessoires" data-price="145000" data-mat="argent" aria-label="Parure Berbère Argent — 145 000 FCFA">
       <div class="pi" style="background:linear-gradient(160deg,#1a2e1a,#0d1a0d)">
-        <img src="Parures argentées.png" alt="Parure Berbère Argent — Marrakech, Maroc" loading="lazy">
+        <img src="Parures argentées.png" alt="Parure Berbère Argent" loading="lazy">
         <div class="pbrow"><span class="bk bn">Nouveau</span></div>
         <div class="pact">
           <button class="pwl" onclick="event.stopPropagation();wl(this)" aria-label="Ajouter à la wishlist">♡</button>
@@ -1540,24 +1565,22 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
         </div>
       </div>
       <div class="pn">Parure Berbère Argent</div>
-      <div class="po">Marrakech, Maroc</div>
       <div class="pp">145 000 FCFA</div>
     </article>
-    <article class="pc" onclick="openPDP(4)" data-cat="accessoires" data-price="98000" data-mat="cuir" aria-label="Sac Cuir Maasaï — 98 000 FCFA">
+    <article class="pc" data-rank="-1" onclick="openPDP(4)" data-cat="accessoires" data-price="98000" data-mat="cuir" aria-label="Sac Cuir Maasaï — 98 000 FCFA">
       <div class="pi" style="background:linear-gradient(160deg,#2e2a1a,#1a1507)">
-        <img src="Sac en cuir Massai.png" alt="Sac Cuir Maasaï — Nairobi, Kenya" loading="lazy">
+        <img src="Sac en cuir Massai.png" alt="Sac Cuir Maasaï" loading="lazy">
         <div class="pact">
           <button class="pwl" onclick="event.stopPropagation();wl(this)" aria-label="Ajouter à la wishlist">♡</button>
           <button class="pqv" onclick="event.stopPropagation();openQV(4)">Vue rapide</button>
         </div>
       </div>
       <div class="pn">Sac Cuir Maasaï</div>
-      <div class="po">Nairobi, Kenya</div>
       <div class="pp">98 000 FCFA</div>
     </article>
     <article class="pc" onclick="openPDP(5)" data-cat="artisanat rare" data-price="350000" data-mat="laine coton" aria-label="Tapis Berbère Ancestral — 350 000 FCFA">
       <div class="pi" style="background:linear-gradient(160deg,#1a1a1a,#0d0d0d)">
-        <img src="Tapis berber ancestral.png" alt="Tapis Berbère Ancestral — Fès, Maroc" loading="lazy">
+        <img src="Tapis berber ancestral.png" alt="Tapis Berbère Ancestral" loading="lazy">
         <div class="pbrow"><span class="bk br">Rare</span></div>
         <div class="pact">
           <button class="pwl" onclick="event.stopPropagation();wl(this)" aria-label="Ajouter à la wishlist">♡</button>
@@ -1565,12 +1588,11 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
         </div>
       </div>
       <div class="pn">Tapis Berbère Ancestral</div>
-      <div class="po">Fès, Maroc</div>
       <div class="pp">350 000 FCFA</div>
     </article>
-    <article class="pc" onclick="openPDP(6)" data-cat="mode-femme mode-homme" data-price="175000" data-mat="coton soie" aria-label="Djellaba Brodée — 175 000 FCFA">
+    <article class="pc" data-rank="-3" onclick="openPDP(6)" data-cat="mode-femme mode-homme" data-price="175000" data-mat="coton soie" aria-label="Djellaba Brodée — 175 000 FCFA">
       <div class="pi" style="background:linear-gradient(160deg,#1a1a2e,#0d0d1a)">
-        <img src="Djellaba Brodée.png" alt="Djellaba Brodée — Tunis, Tunisie" loading="lazy">
+        <img src="Djellaba Brodée.png" alt="Djellaba Brodée" loading="lazy">
         <div class="pbrow"><span class="bk bn">Nouveau</span></div>
         <div class="pact">
           <button class="pwl" onclick="event.stopPropagation();wl(this)" aria-label="Ajouter à la wishlist">♡</button>
@@ -1578,12 +1600,11 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
         </div>
       </div>
       <div class="pn">Djellaba Brodée</div>
-      <div class="po">Tunis, Tunisie</div>
       <div class="pp">175 000 FCFA</div>
     </article>
     <article class="pc" onclick="openPDP(7)" data-cat="artisanat rare" data-price="680000" data-mat="bois bronze" aria-label="Plateau Africain Signature — 680 000 FCFA">
       <div class="pi" style="background:linear-gradient(160deg,#2e2e1a,#1a1a0d)">
-        <img src="Plateau Africain DG.jpg" alt="Plateau Africain Signature — Niamey, Niger" loading="lazy">
+        <img src="Plateau Africain DG.jpg" alt="Plateau Africain Signature" loading="lazy">
         <div class="pbrow"><span class="bk br">Rare</span></div>
         <div class="pact">
           <button class="pwl" onclick="event.stopPropagation();wl(this)" aria-label="Ajouter à la wishlist">♡</button>
@@ -1591,7 +1612,6 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
         </div>
       </div>
       <div class="pn">Plateau Africain Signature</div>
-      <div class="po">Niamey, Niger</div>
       <div class="pp">680 000 FCFA</div>
     </article>
   </div>
@@ -1599,6 +1619,25 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
   <div id="load-more-wrap">
     <button id="load-more-btn" onclick="loadMoreProducts()">Voir plus de pièces</button>
     <div id="cat-count"></div>
+  </div>
+</section>
+
+<!-- BIENTÔT DISPONIBLE -->
+<section id="bientot" aria-label="Catégories bientôt disponibles">
+  <div class="rv">
+    <p class="sl">Prochainement</p>
+    <h2 class="st">Bientôt <em>disponible</em></h2>
+    <div class="sd"></div>
+  </div>
+  <div class="soongrid rv">
+    <div class="sooncard"><span class="bk br">Bientôt disponible</span><h3>Abayas customisées</h3><p>Touches de tissus africains, de kanté et de bogolan</p></div>
+    <div class="sooncard"><span class="bk br">Bientôt disponible</span><h3>Ceintures</h3><p>Bogolan, kanté ou cuir, pensées pour les abayas</p></div>
+    <div class="sooncard"><span class="bk br">Bientôt disponible</span><h3>Linge de maison</h3><p>Draps, rideaux, taies, couvertures, housses de canapé et de chaises de table à manger, chemins de table — en tissu africain, perlés au bord ou au centre</p></div>
+    <div class="sooncard"><span class="bk br">Bientôt disponible</span><h3>Tableaux en perles</h3><p>Des tableaux composés de perles</p></div>
+    <div class="sooncard"><span class="bk br">Bientôt disponible</span><h3>Tableaux artisanaux du musée</h3><p>Des tableaux artisanaux à accrocher chez soi</p></div>
+    <div class="sooncard"><span class="bk br">Bientôt disponible</span><h3>Objets en bois</h3><p>Couverts, meubles et autres objets</p></div>
+    <div class="sooncard"><span class="bk br">Bientôt disponible</span><h3>Paniers</h3><p>Pour la maison et le quotidien</p></div>
+    <div class="sooncard"><span class="bk br">Bientôt disponible</span><h3>Accessoires de voiture</h3><p>Une touche d'Afrique sur la route</p></div>
   </div>
 </section>
 
@@ -1620,7 +1659,7 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
 <section id="gallery" style="background:#050402;padding-top:6rem;padding-bottom:6rem" aria-label="Galerie artistique">
   <div class="rv">
     <p class="sl">Galerie Artistique</p>
-    <h2 class="st">L'Afrique en <em>images</em></h2>
+    <h2 class="st">Afrique en <em>Images</em></h2>
     <div class="sd"></div>
   </div>
   <div class="gg rv">
@@ -1639,10 +1678,10 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
       <div class="gov"></div>
       <div class="gcap">Bogolan contemporain</div>
     </div>
-    <div class="gi" role="button" tabindex="0" aria-label="Agrandir — Tissu royal Kente" onclick="openLightbox(3)">
-      <div class="gbg gb4"><img src="Robe Kenté Royale.png" alt="Robe Kente Royale" loading="lazy"></div>
+    <div class="gi" role="button" tabindex="0" aria-label="Agrandir — Tissu royal Kanté" onclick="openLightbox(3)">
+      <div class="gbg gb4"><img src="Robe Kenté Royale.png" alt="Robe Kanté Royale" loading="lazy"></div>
       <div class="gov"></div>
-      <div class="gcap">Tissu royal Kente</div>
+      <div class="gcap">Tissu royal Kanté</div>
     </div>
     <div class="gi" role="button" tabindex="0" aria-label="Agrandir — Savoir-faire d'or" onclick="openLightbox(4)">
       <div class="gbg gb5"><img src="Plateau Africain DG4.jpg" alt="Plateau Africain DG4" loading="lazy"></div>
@@ -1699,7 +1738,7 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
     <!-- Colonne gauche -->
     <div>
       <p style="font-size:.72rem;font-weight:300;color:rgba(250,246,240,.6);line-height:2;margin-bottom:1.8rem">
-        Mémoires d'Afrique est née d'une conviction profonde : que les savoir-faire ancestraux du continent méritent une scène mondiale. Fondée à Niamey, au cœur du Sahel, la maison rassemble des pièces façonnées par des artisanes et artisans d'exception — tisserands du Ghana, brodeurs du Sénégal, sculpteurs de Côte d'Ivoire, tanneurs du Kenya, maîtres-tapissiers du Maroc — pour les offrir à celles et ceux qui savent reconnaître la valeur du geste humain.
+        Mémoire d'Afrique est née d'une conviction profonde : que les savoir-faire ancestraux du continent méritent une scène mondiale. Fondée à Niamey, au cœur du Sahel, la maison rassemble des pièces façonnées par des artisanes et artisans d'exception — tisserands du Ghana, brodeurs du Sénégal, sculpteurs de Côte d'Ivoire, tanneurs du Kenya, maîtres-tapissiers du Maroc — pour les offrir à celles et ceux qui savent reconnaître la valeur du geste humain.
       </p>
       <p style="font-size:.72rem;font-weight:300;color:rgba(250,246,240,.6);line-height:2">
         Chaque pièce que nous sélectionnons raconte une histoire : celle d'une technique transmise de génération en génération, d'un matériau puisé dans la terre ou dans la forêt, d'un motif qui parle de royaumes, de rites et de mémoire collective. Notre mission n'est pas seulement de vendre des objets beaux — c'est de documenter, de valoriser <strong style="color:var(--or);font-weight:400">et de perpétuer l'âme africaine</strong> dans tout ce qu'elle a de vivant, de complexe et d'irremplaçable.
@@ -1711,13 +1750,13 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
       <!-- Citation -->
       <div style="border-left:2px solid var(--or);padding-left:1.6rem;margin-bottom:2.2rem">
         <p style="font-family:var(--fd);font-size:1.15rem;font-style:italic;font-weight:300;color:var(--ivoire);line-height:1.65;margin-bottom:.9rem">
-          "Posséder une pièce de Mémoires d'Afrique, c'est tenir entre ses mains un fragment vivant du continent — et choisir de le transmettre."
+          "Posséder une pièce de Mémoire d'Afrique, c'est tenir entre ses mains un fragment vivant du continent — et choisir de le transmettre."
         </p>
         <span style="font-size:.52rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(201,169,110,.5)">Amadou Binta Diallo · Fondatrice</span>
       </div>
 
       <p style="font-size:.72rem;font-weight:300;color:rgba(250,246,240,.6);line-height:2">
-        Mémoires d'Afrique travaille en relation directe avec ses artisans. Pas d'intermédiaire, pas de reproduction industrielle. Chaque commande est passée à une main, à un atelier, à une famille. Nous veillons à ce que la juste valeur soit rendue à ceux qui créent, et à ce que chaque pièce qui vous parvient soit accompagnée de son histoire : son origine, son artisan, sa signification.
+        Avec Mémoire d'Afrique, chaque commande est passée à une main, à un atelier, à une famille. Nous veillons à ce que la juste valeur soit rendue à ceux qui créent, et à ce que chaque pièce qui vous parvient soit accompagnée de son histoire : son origine, son artisan, sa signification.
       </p>
     </div>
   </div>
@@ -1734,7 +1773,7 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
     </div>
     <div style="background:#0a0806;padding:2rem 1rem;text-align:center">
       <div style="font-family:var(--fd);font-size:2.4rem;font-weight:300;color:var(--or);line-height:1">100%</div>
-      <div style="font-size:.5rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(201,169,110,.45);margin-top:.55rem">Artisans en direct</div>
+      <div style="font-size:.5rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(201,169,110,.45);margin-top:.55rem">Artisans</div>
     </div>
   </div>
 </section>
@@ -1755,7 +1794,7 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
       <div class="dqm" aria-hidden="true">"</div>
       <blockquote class="dq">L'Afrique n'est pas seulement un continent —<br>c'est un <em>univers de création</em>, de mémoire<br>et de beauté intemporelle.</blockquote>
       <p class="dt">Mémoire d'Afrique est née d'une évidence que j'ai portée longtemps avant de la formuler : les savoir-faire artisanaux africains sont parmi les plus sophistiqués au monde, et pourtant ils demeurent trop souvent invisibles aux yeux de ceux qui apprécient le luxe véritable. J'ai voulu corriger cette injustice — non par militantisme, mais par amour du beau.</p>
-      <p class="dt">Chaque pièce que nous proposons est le fruit d'un dialogue patient avec des artisans d'exception — tisserands kente du Ghana, maroquiniers maasaï du Kenya, teinturiers bogolan du Mali. Des hommes et des femmes dont les mains transmettent, depuis des générations, une intelligence du geste que nulle machine ne saurait reproduire. Nous ne sélectionnons pas des objets ; nous choisissons des histoires.</p>
+      <p class="dt">Chaque pièce que nous proposons est le fruit d'un dialogue patient avec des artisans d'exception — tisserands kanté du Ghana, maroquiniers maasaï du Kenya, teinturiers bogolan du Mali. Des hommes et des femmes dont les mains transmettent, depuis des générations, une intelligence du geste que nulle machine ne saurait reproduire. Nous ne sélectionnons pas des objets ; nous choisissons des histoires.</p>
       <p class="dt">Notre exigence est double : honorer la tradition sans la figer, et offrir à nos clientes une expérience d'achat à la hauteur de la rareté de ce qu'elles acquièrent. Chaque commande est traitée avec la rigueur d'un atelier de haute couture — emballage, délai de fabrication, suivi personnalisé. Parce que la beauté africaine mérite ce niveau d'attention.</p>
       <p class="dt">Je vous invite à entrer dans cet univers avec curiosité et confiance. Derrière chaque pièce, il y a une main, un territoire, une mémoire. Et désormais, il y a vous.</p>
       <div class="dsig">Amadou Binta Diallo</div>
@@ -1981,15 +2020,15 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
     <!-- Article 1 -->
     <article style="background:rgba(201,169,110,.03);border:1px solid rgba(201,169,110,.1);cursor:pointer;transition:border-color .3s,transform .3s" onclick="openArticle(0)" onmouseenter="this.style.borderColor='rgba(201,169,110,.35)';this.style.transform='translateY(-4px)'" onmouseleave="this.style.borderColor='rgba(201,169,110,.1)';this.style.transform=''">
       <div style="background:linear-gradient(160deg,#2d1a0e,#1a0f07);height:180px;display:flex;align-items:center;justify-content:center;padding:2rem">
-        <div style="font-family:var(--fd);font-size:2.5rem;color:rgba(201,169,110,.2);font-style:italic;text-align:center;line-height:1.1">Kente<br>Royal</div>
+        <div style="font-family:var(--fd);font-size:2.5rem;color:rgba(201,169,110,.2);font-style:italic;text-align:center;line-height:1.1">Kanté<br>Royal</div>
       </div>
       <div style="padding:1.6rem">
         <div style="display:flex;gap:.6rem;margin-bottom:1rem;align-items:center">
           <span style="font-size:.5rem;letter-spacing:.16em;text-transform:uppercase;color:var(--or);border:1px solid rgba(201,169,110,.3);padding:.2rem .6rem">Tissage</span>
           <span style="font-size:.55rem;color:rgba(250,246,240,.3);letter-spacing:.06em">5 min de lecture · Août 2025</span>
         </div>
-        <h3 style="font-family:var(--fd);font-size:1.3rem;font-style:italic;color:var(--ivoire);margin-bottom:.7rem;line-height:1.3">L'art du Kente : quand le tissu parle pour le roi</h3>
-        <p style="font-size:.75rem;color:rgba(250,246,240,.5);line-height:1.75;margin-bottom:1.2rem">Au Ghana, le tissu kente n'est pas un simple vêtement — c'est un langage codé, réservé aux souverains et aux grandes cérémonies. Kwame Osei perpétue cette tradition depuis quarante ans dans son atelier d'Accra.</p>
+        <h3 style="font-family:var(--fd);font-size:1.3rem;font-style:italic;color:var(--ivoire);margin-bottom:.7rem;line-height:1.3">L'art du Kanté : quand le tissu parle pour le roi</h3>
+        <p style="font-size:.75rem;color:rgba(250,246,240,.5);line-height:1.75;margin-bottom:1.2rem">Au Ghana, le tissu kanté n'est pas un simple vêtement — c'est un langage codé, réservé aux souverains et aux grandes cérémonies. Kwame Osei perpétue cette tradition depuis quarante ans dans son atelier d'Accra. Aujourd'hui, ce savoir-faire royal n'est plus réservé aux cours : une touche de kanté suffit pour s'habiller avec élégance au quotidien.</p>
         <div style="font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--or)">Lire l'article →</div>
       </div>
     </article>
@@ -2048,14 +2087,14 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
   <div class="arti-grid rv rv-d1">
 
     <div class="arti-card">
-      <img class="arti-img" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&q=80&auto=format&fit=crop&crop=faces" alt="Kofi Mensah — Tisserand Kente" loading="lazy">
+      <img class="arti-img" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&q=80&auto=format&fit=crop&crop=faces" alt="Kofi Mensah — Tisserand Kanté" loading="lazy">
       <div class="arti-overlay"></div>
       <div class="arti-years">32</div>
       <div class="arti-info">
         <div class="arti-country">🇬🇭 Ghana · Kumasi</div>
         <div class="arti-name">Kofi Mensah</div>
-        <div class="arti-craft">Tisserand Kente — Maître Artisan</div>
-        <div class="arti-bio">Héritier d'une lignée de tisserands Ashanti, Kofi perpétue depuis 32 ans l'art du Kente royal. Son métier à tisser, transmis par son père, produit des bandes de soie et de coton dont la complexité des motifs raconte l'histoire de son peuple.</div>
+        <div class="arti-craft">Tisserand Kanté — Maître Artisan</div>
+        <div class="arti-bio">Héritier d'une lignée de tisserands Ashanti, Kofi perpétue depuis 32 ans l'art du Kanté royal. Son métier à tisser, transmis par son père, produit des bandes de soie et de coton dont la complexité des motifs raconte l'histoire de son peuple.</div>
       </div>
     </div>
 
@@ -2224,6 +2263,7 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
         <li><a href="#products" onclick="filterAndGoto('accessoires')">Accessoires</a></li>
         <li><a href="#products" onclick="filterAndGoto('artisanat')">Artisanat d'Art</a></li>
         <li><a href="#products" onclick="filterAndGoto('rare')">Pièces Rares</a></li>
+        <li><a href="#bientot">Bientôt disponible</a></li>
       </ul>
     </nav>
     <nav aria-label="Informations">
@@ -2534,7 +2574,7 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
     <div class="qvi">
       <div><span class="bk br" id="qvbg">Rare</span></div>
       <div class="qvn" id="qvn">Boubou Brodé d'Or</div>
-      <div style="font-size:.54rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(201,169,110,.55)" id="qvo">Dakar, Sénégal</div>
+      <div style="font-size:.54rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(201,169,110,.55)" id="qvo"></div>
       <div class="qvp" id="qvp">285 000 FCFA</div>
       <div class="qvd" id="qvd">Pièce d'exception tissée à la main selon des techniques transmises depuis trois siècles.</div>
       <div class="qvdet">
@@ -2716,7 +2756,7 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
           <div class="docs-hist-item">
             <div class="docs-hist-ico">📦</div>
             <div class="docs-hist-info">
-              <div class="docs-hist-name">Bon de livraison — Robe Kente Royale</div>
+              <div class="docs-hist-name">Bon de livraison — Robe Kanté Royale</div>
               <div class="docs-hist-meta">LIV-2026-000634 · 15 mai 2026 · En transit</div>
             </div>
             <button class="docs-hist-dl" onclick="genDemoDelivery(this)">⬇ PDF</button>
@@ -2729,7 +2769,7 @@ body.light .pay-confirm-msg{color:rgba(26,15,7,.5)}
         <div class="docs-sep">Suivi livraisons</div>
         <div style="background:rgba(201,169,110,.05);border:1px solid rgba(201,169,110,.12);padding:1.1rem 1.2rem;margin-bottom:.85rem">
           <div style="font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(201,169,110,.45);margin-bottom:.5rem">Commande en transit</div>
-          <div style="font-size:.82rem;color:var(--ivoire);margin-bottom:.3rem">Robe Kente Royale × 1</div>
+          <div style="font-size:.82rem;color:var(--ivoire);margin-bottom:.3rem">Robe Kanté Royale × 1</div>
           <div style="font-size:.65rem;color:rgba(201,169,110,.6);margin-bottom:.7rem">TRK-29052026-4821 · DHL Express · Estimée dans 3 jours</div>
           <div style="display:flex;gap:.5rem;margin-bottom:.8rem">
             <div style="flex:1;height:3px;background:var(--or);border-radius:2px"></div>
@@ -3026,7 +3066,7 @@ const admSections = {
         </div>`).join('')}
       </div>
       <div style="font-size:.52rem;letter-spacing:.2em;text-transform:uppercase;color:var(--or);opacity:.7;margin-bottom:.7rem">Dernières commandes</div>
-      ${[['#MBA-127','Koffi A.','Boubou Brodé','285 000','✅ Livrée'],['#MBA-126','Fatou D.','Robe Kenté','320 000','🚚 En cours'],['#MBA-125','Aminata S.','Parure Berbère','145 000','⏳ En attente'],['#MBA-124','Ibrahim B.','Masque Baoulé','195 000','✅ Livrée']].map(([ref,client,prod,prix,status])=>`
+      ${[['#MBA-127','Koffi A.','Boubou Brodé','285 000','✅ Livrée'],['#MBA-126','Fatou D.','Robe Kanté','320 000','🚚 En cours'],['#MBA-125','Aminata S.','Parure Berbère','145 000','⏳ En attente'],['#MBA-124','Ibrahim B.','Masque Baoulé','195 000','✅ Livrée']].map(([ref,client,prod,prix,status])=>`
       <div style="display:flex;align-items:center;justify-content:space-between;padding:.65rem 0;border-bottom:1px solid rgba(201,169,110,.07);font-size:.66rem">
         <div><div style="color:var(--or)">${ref}</div><div style="color:rgba(250,246,240,.4)">${client}</div></div>
         <div style="color:rgba(250,246,240,.6);max-width:100px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${prod}</div>
@@ -3072,7 +3112,7 @@ const admSections = {
         <button style="border:1px solid rgba(201,169,110,${i===0?.4:.15});background:rgba(201,169,110,${i===0?.1:'.03'});color:${i===0?'var(--or)':'rgba(250,246,240,.4)'};font-size:.54rem;letter-spacing:.1em;padding:.35rem .7rem;cursor:pointer;text-transform:uppercase" onclick="this.parentNode.querySelectorAll('button').forEach(b=>b.style.setProperty('border-color','rgba(201,169,110,.15)'));this.style.borderColor='rgba(201,169,110,.4)';toast('Filtre : ${s}')">${s}</button>`).join('')}
       </div>
       ${[['#MBA-127','Koffi Assibi','Boubou Brodé Or','285 000','2026-05-29','Livrée','ok'],
-         ['#MBA-126','Fatou Diallo','Robe Kenté Royale','320 000','2026-05-28','En cours','info'],
+         ['#MBA-126','Fatou Diallo','Robe Kanté Royale','320 000','2026-05-28','En cours','info'],
          ['#MBA-125','Aminata Sow','Parure Berbère','145 000','2026-05-27','En attente','warn'],
          ['#MBA-124','Ibrahim Barry','Masque Baoulé','195 000','2026-05-25','Livrée','ok'],
          ['#MBA-123','Mariam Touré','Tapis Berbère','420 000','2026-05-24','Livrée','ok'],
@@ -3208,7 +3248,7 @@ const admSections = {
         <div style="font-size:.58rem;color:rgba(250,246,240,.35);text-align:right;margin-top:.3rem">↗ +18% vs période précédente</div>
       </div>
       <div style="font-size:.52rem;letter-spacing:.18em;text-transform:uppercase;color:var(--or);opacity:.7;margin-bottom:.8rem">Top produits</div>
-      ${[['Boubou Brodé d\'Or','47 ventes','1 339 500 F'],['Robe Kenté Royale','38 ventes','12 160 000 F'],['Parure Berbère','29 ventes','4 205 000 F'],['Masque Baoulé','22 ventes','4 290 000 F']].map(([n,v,ca],i)=>`
+      ${[['Boubou Brodé d\'Or','47 ventes','1 339 500 F'],['Robe Kanté Royale','38 ventes','12 160 000 F'],['Parure Berbère','29 ventes','4 205 000 F'],['Masque Baoulé','22 ventes','4 290 000 F']].map(([n,v,ca],i)=>`
       <div style="display:flex;align-items:center;gap:.8rem;padding:.5rem 0;border-bottom:1px solid rgba(201,169,110,.06)">
         <div style="font-family:var(--fd);font-size:1rem;color:rgba(201,169,110,.3);width:18px;text-align:center">${i+1}</div>
         <div style="flex:1"><div style="font-size:.65rem;color:var(--ivoire)">${n}</div><div style="font-size:.58rem;color:rgba(250,246,240,.35)">${v}</div></div>
@@ -3387,6 +3427,7 @@ function applyAllFilters(){
     card.style.display = (catOk && priceOk && paysOk && matOk && availOk) ? '' : 'none';
   });
 
+  grid.classList.toggle('sorted', sort !== 'default');
   // 2. Trier les cartes visibles
   if(sort !== 'default'){
     const visible = cards.filter(c=>c.style.display!=='none');
@@ -3450,7 +3491,7 @@ function searchProds(query){
     let textOk = true;
     if(q){
       const p = prods[i];
-      const haystack = p ? [p.n, p.o, p.m, p.a, p.d].join(' ').toLowerCase() : '';
+      const haystack = p ? [p.n, p.k, p.m, p.a, p.d].join(' ').toLowerCase() : '';
       textOk = haystack.includes(q);
     }
     card.style.display = (catOk && priceOk && textOk) ? '' : 'none';
@@ -3685,7 +3726,7 @@ function runSearch(q){
   if(!q){ res.innerHTML=''; empty.style.display='none'; return; }
   const hits=prods.filter(p=>
     p.n.toLowerCase().includes(q)||
-    (p.o||'').toLowerCase().includes(q)||
+    (p.k||'').toLowerCase().includes(q)||
     (p.m||'').toLowerCase().includes(q)||
     (p.a||'').toLowerCase().includes(q)||
     (p.d||'').toLowerCase().includes(q)
@@ -3698,7 +3739,7 @@ function runSearch(q){
       <img class="sr-img" src="${p.img}" alt="${p.n}" loading="lazy">
       <div class="sr-info">
         <div class="sr-name">${p.n}</div>
-        <div class="sr-meta">${p.o||''} ${p.b?'· '+p.b:''}</div>
+        <div class="sr-meta">${p.b||''}</div>
       </div>
       <div class="sr-price">${p.p}</div>
     </div>`;
@@ -4148,9 +4189,9 @@ const prods=[
   {img:'Masque Baoulé sculpé.png',imgs:['Masque Baoulé sculpé.png'],n:'Masque Sculpté Baoulé',o:"Abidjan, Côte d'Ivoire",p:'420 000 FCFA',b:'Nouveau',
    d:"Œuvre sacrée taillée dans l'ébène massif par un maître sculpteur baoulé de 5e génération. Chaque détail révèle un dialogue entre l'humain et le divin, entre le visible et l'invisible.",
    m:'Ébène massif & pigments naturels',a:'Kofi Asante',tech:'Sculpture à la gouge & pigmentation végétale',dims:'H. 42 cm × L. 18 cm × P. 12 cm',care:'Dépoussiérage doux · Cire naturelle 1× par an',delai:'Pièce finie — livraison immédiate',stock:1,sizes:null},
-  {img:'Robe Kenté Royale.png',imgs:['Robe Kenté Royale.png'],n:'Robe Kente Royale',o:'Accra, Ghana',p:'195 000 FCFA',b:'Rare',
-   d:'Tissu kente royal tissé sur métier à bandes traditionnels, motifs exclusifs du royaume Ashanti réservés aux cérémonies de prestige. Teintes naturelles indigo et or.',
-   m:'Soie & coton tissés à la main',a:'Kwame Osei',tech:'Tissage à bandes kente sur métier traditionnel',dims:'Coupe robe longue — guide tailles inclus',care:'Lavage à la main eau froide · Séchage à l\'ombre',delai:'3 à 5 semaines selon taille',stock:3,sizes:['XS','S','M','L','XL']},
+  {img:'Robe Kenté Royale.png',imgs:['Robe Kenté Royale.png'],n:'Robe Kanté Royale',k:'kente kenté kante',o:'Accra, Ghana',p:'195 000 FCFA',b:'Rare',
+   d:'Tissu kanté royal tissé sur métier à bandes traditionnels, motifs exclusifs du royaume Ashanti réservés aux cérémonies de prestige. Teintes naturelles indigo et or.',
+   m:'Soie & coton tissés à la main',a:'Kwame Osei',tech:'Tissage à bandes kanté sur métier traditionnel',dims:'Coupe robe longue — guide tailles inclus',care:'Lavage à la main eau froide · Séchage à l\'ombre',delai:'3 à 5 semaines selon taille',stock:3,sizes:['XS','S','M','L','XL']},
   {img:'Parures argentées.png',imgs:['Parures argentées.png'],n:'Parure Berbère Argent',o:'Marrakech, Maroc',p:'145 000 FCFA',b:'Nouveau',
    d:'Parure en argent 925 massif ciselé à la main, ornée de corail rouge naturel de Méditerranée et de pierres semi-précieuses du Grand Atlas. Ensemble collier + boucles d\'oreilles.',
    m:'Argent 925 massif, corail naturel',a:'Fatima Benali',tech:'Ciselure & filigrane à la main',dims:'Collier L. 42 cm + boucles d\'oreilles L. 6 cm',care:'Chiffon doux anti-ternissement · Éviter le contact eau',delai:'Disponible immédiatement',stock:5,sizes:null},
@@ -4190,7 +4231,7 @@ function openQV(idx){
     thumbsWrap.innerHTML='';
   }
   document.getElementById('qvn').textContent=p.n;
-  document.getElementById('qvo').textContent=p.o;
+  document.getElementById('qvo').textContent='';
   document.getElementById('qvp').textContent=p.p;
   document.getElementById('qvd').textContent=p.d;
   document.getElementById('qvmat').textContent=p.m;
@@ -4321,13 +4362,15 @@ INTELLIGENCE & CONNAISSANCES :
 BOUTIQUE MÉMOIRE D'AFRIQUE :
 - Boubou Brodé d'Or : 285 000 FCFA (Sénégal)
 - Masque Baoulé sculpté : 420 000 FCFA (Côte d'Ivoire)
-- Robe Kente Royale : 195 000 FCFA (Ghana)
+- Robe Kanté Royale : 195 000 FCFA (Ghana)
 - Parure Berbère Argent : 145 000 FCFA (Maroc)
 - Sac Cuir Maasaï : 98 000 FCFA (Kenya)
 - Tapis Berbère Ancestral : 350 000 FCFA (Maroc)
 - Djellaba Brodée : 175 000 FCFA (Tunisie)
 - Plateau Africain DG : 680 000 FCFA (Niger)
 - Fondatrice : Amadou Binta Diallo
+- Clientèle visée : surtout féminine (environ 80 %), classe moyenne. Parle de qualité, de durabilité et de confiance, sans discours élitiste
+- Bientôt disponible (aucun prix communiqué) : abayas customisées, ceintures, tableaux en perles, tableaux artisanaux, objets en bois, linge de maison, accessoires de voiture, paniers
 - Livraison nationale 7-14j, internationale 14-21j
 - Paiements : MyNITA, Amana, Visa, Mastercard, PayPal
 - WhatsApp : +227 78 00 09 22 | Email : contact@memoireafrique.com
@@ -4467,7 +4510,7 @@ const amaraIntents = [
       const name = userName ? ` ${userName}` : '';
       return R([
         `Nos pièces vont de <strong>98 000 FCFA</strong> (Sac Cuir Maasaï) jusqu'à <strong>680 000 FCFA</strong> (Plateau Africain DG) ✦ Vous avez un budget en tête${name} ? Je vous trouverai quelque chose de magnifique dans votre fourchette !`,
-        `Chez nous${name}, on a pour tous les projets : la <strong>Parure Berbère</strong> à 145 000 F, la <strong>Robe Kente</strong> à 195 000 F… Dites-moi votre budget et je m'adapte — promis, on trouvera quelque chose de parfait ! ✦`,
+        `Chez nous${name}, on a pour tous les projets : la <strong>Parure Berbère</strong> à 145 000 F, la <strong>Robe Kanté</strong> à 195 000 F… Dites-moi votre budget et je m'adapte — promis, on trouvera quelque chose de parfait ! ✦`,
         `Le prix le plus bas est <strong>98 000 FCFA</strong> et le plus élevé <strong>680 000 FCFA</strong>${name}. Mais franchement, chaque pièce vaut bien plus que son prix — c'est du vrai artisanat africain certifié. Quelle est votre enveloppe ?`
       ]);
     }
@@ -4477,7 +4520,7 @@ const amaraIntents = [
   { test: q => /\b(cadeau|offrir|offre|anniversaire|fête|fete|noel|noël|mariage|baptême|bapteme|naissance|gift|surprise)/i.test(q),
     reply: () => R([
       `Oh, une surprise pour quelqu'un de spécial ? J'adore ça ! 🎁 Pour un cadeau mémorable, je recommande la <strong>Parure Berbère Argent</strong> (145 000 F) — dans un coffret doré — ou le <strong>Sac Cuir Maasaï</strong> (98 000 F). C'est toujours un coup de cœur. C'est pour qui ?`,
-      `Un cadeau africain, c'est toujours une émotion ✦ Notre <strong>Robe Kente Royale</strong> (195 000 F) fait fondre les cœurs, et l'emballage premium avec ruban doré est inclus. C'est pour une occasion particulière ? Dites-m'en plus !`,
+      `Un cadeau africain, c'est toujours une émotion ✦ Notre <strong>Robe Kanté Royale</strong> (195 000 F) fait fondre les cœurs, et l'emballage premium avec ruban doré est inclus. C'est pour une occasion particulière ? Dites-m'en plus !`,
       `Quelle belle attention ! Pour offrir, je pense à la <strong>Djellaba Brodée</strong> (175 000 F) ou la <strong>Parure Berbère</strong> (145 000 F). On dit que les plus beaux cadeaux viennent d'Afrique ✦ C'est pour un homme, une femme ? J'affine ma suggestion !`
     ])
   },
@@ -4485,8 +4528,8 @@ const amaraIntents = [
   // ── Mode femme ─────────────────────────────────────────────────────────────
   { test: q => /\b(femme|robe|tenue|féminin|feminine|dame|madame|elegante|élégante|soirée|soiree|ceremonie|cérémonie)/i.test(q),
     reply: () => R([
-      `Pour une femme qui veut porter l'Afrique avec élégance, notre <strong>Robe Kente Royale</strong> du Ghana (195 000 F) est absolument somptueuse ✦ La <strong>Djellaba Brodée</strong> de Tunisie (175 000 F) est aussi un coup de cœur. Pour quelle occasion vous habillez-vous ?`,
-      `Ah, les tenues féminines africaines — c'est ma passion ! 😍 La <strong>Robe Kente Royale</strong> (195 000 F) et la <strong>Parure Berbère Argent</strong> (145 000 F) s'accordent à merveille pour une soirée. Vous voulez quelque chose de discret ou d'affirmé ?`
+      `Pour une femme qui veut porter l'Afrique avec élégance, notre <strong>Robe Kanté Royale</strong> du Ghana (195 000 F) est absolument somptueuse ✦ La <strong>Djellaba Brodée</strong> de Tunisie (175 000 F) est aussi un coup de cœur. Pour quelle occasion vous habillez-vous ?`,
+      `Ah, les tenues féminines africaines — c'est ma passion ! 😍 La <strong>Robe Kanté Royale</strong> (195 000 F) et la <strong>Parure Berbère Argent</strong> (145 000 F) s'accordent à merveille pour une soirée. Vous voulez quelque chose de discret ou d'affirmé ?`
     ])
   },
 
@@ -4566,10 +4609,10 @@ const amaraIntents = [
   },
 
   // ── Culture africaine ──────────────────────────────────────────────────────
-  { test: q => /\b(culture|tradition|histoire africaine|afrique sub|sahel|sahara|kente|boubou|bogolan|wax|ankara|batik|griot|tam-tam|tam tam)/i.test(q),
+  { test: q => /\b(culture|tradition|histoire africaine|afrique sub|sahel|sahara|kente|kant|kante|boubou|bogolan|wax|ankara|batik|griot|tam-tam|tam tam)/i.test(q),
     reply: () => R([
-      `Ah, la culture africaine — c'est mon terrain de jeu favori ! 😍 Le <strong>Kente</strong> du Ghana, par exemple, est tissé depuis le 11e siècle et chaque couleur a une signification — l'or symbolise la royauté, le vert la croissance. Vous voulez en savoir plus sur un aspect précis ?`,
-      `Quelle belle curiosité ! ✦ L'Afrique est un continent de 54 pays avec des milliers de traditions textiles. Le <strong>Bogolan</strong> du Mali, le <strong>Kente</strong> du Ghana, le tissu <strong>Ankara</strong>… chacun raconte des siècles d'histoire. Qu'est-ce qui vous passionne le plus ?`,
+      `Ah, la culture africaine — c'est mon terrain de jeu favori ! 😍 Le <strong>Kanté</strong> du Ghana, par exemple, est tissé depuis le 11e siècle et chaque couleur a une signification — l'or symbolise la royauté, le vert la croissance. Vous voulez en savoir plus sur un aspect précis ?`,
+      `Quelle belle curiosité ! ✦ L'Afrique est un continent de 54 pays avec des milliers de traditions textiles. Le <strong>Bogolan</strong> du Mali, le <strong>Kanté</strong> du Ghana, le tissu <strong>Ankara</strong>… chacun raconte des siècles d'histoire. Qu'est-ce qui vous passionne le plus ?`,
       `La richesse culturelle africaine est infinie ! Le <strong>Wax</strong> (batik néerlandais adopté par l'Afrique) est devenu un symbole d'identité africaine. Le <strong>Griot</strong> est le gardien de la mémoire orale… Vous souhaitez explorer quelle tradition ? ✦`
     ])
   },
@@ -5245,8 +5288,8 @@ const REVIEWS = {
     { name:'Kofi A.', country:'🇨🇮', rating:5, text:'Pièce de collection magnifique, le bois est d\'une qualité exceptionnelle. La patine est authentique. Je recommande vivement.', date:'5 août 2026', verified:true },
     { name:'Marie-Claire P.', country:'🇧🇪', rating:4, text:'Très satisfaite de mon achat. Le masque est encore plus beau en vrai que sur les photos. Livraison soignée.', date:'29 juil. 2026', verified:true },
   ],
-  2: [ // Robe Kente
-    { name:'Adwoa S.', country:'🇬🇭', rating:5, text:'La Robe Kente est un véritable chef-d\'œuvre. Les couleurs sont vibrantes et le tissu est d\'une douceur incroyable. Je me sens royale quand je la porte.', date:'8 sept. 2026', verified:true },
+  2: [ // Robe Kanté
+    { name:'Adwoa S.', country:'🇬🇭', rating:5, text:'La Robe Kanté est un véritable chef-d\'œuvre. Les couleurs sont vibrantes et le tissu est d\'une douceur incroyable. Je me sens royale quand je la porte.', date:'8 sept. 2026', verified:true },
     { name:'Nadia K.', country:'🇨🇦', rating:5, text:'Commandé pour un mariage — absolument parfait. Tout le monde voulait savoir d\'où venait ma robe.', date:'1 sept. 2026', verified:true },
     { name:'Ama O.', country:'🇬🇭', rating:4, text:'Tissu authentique, coupe magnifique. Attention aux tailles, j\'aurais dû prendre une taille au-dessus.', date:'15 août 2026', verified:false },
   ],
@@ -5402,14 +5445,14 @@ function closeTrack(){
 const LK_SLIDES = [
   {
     img: 'Robe Kenté Royale.png',
-    caption: 'Look Cérémonie — Ghana',
+    caption: 'Look Cérémonie',
     hotspots: [
       { x:50, y:35, prodIdx:2, tip:'top' },
     ]
   },
   {
     img: 'sac à main bogolan noir 1.jpg',
-    caption: 'Look Quotidien Chic — Mali',
+    caption: 'Look Quotidien Chic',
     hotspots: [
       { x:48, y:55, prodIdx:6, tip:'top' },
       { x:35, y:72, prodIdx:4, tip:'top' },
@@ -5417,7 +5460,7 @@ const LK_SLIDES = [
   },
   {
     img: 'Plateau Africain DG4.jpg',
-    caption: 'Art de Vivre — Niger',
+    caption: 'Art de Vivre',
     hotspots: [
       { x:55, y:40, prodIdx:0, tip:'top' },
       { x:30, y:60, prodIdx:7, tip:'top' },
@@ -5675,7 +5718,6 @@ function openCompareModal(){
     ['',        p=>p.img,   true],
     ['Nom',     p=>p.n],
     ['Prix',    p=>`<span style="color:var(--or);font-family:var(--fd);font-style:italic">${p.p}</span>`],
-    ['Origine', p=>p.o],
     ['Matière', p=>p.m],
     ['Technique',p=>p.tech||'—'],
     ['Dimensions',p=>p.dims||'—'],
@@ -5722,14 +5764,14 @@ document.addEventListener('DOMContentLoaded',()=>{
 
 // ─── LIGHTBOX GALERIE ─────────────────────────────────────────────────────────
 const LB_ITEMS = [
-  {src:'Plateau Africain DG2.jpg',    cap:'Art de vivre — Niger'},
-  {src:'Masque Baoulé sculpé.png',    cap:'Argile ancestrale — Côte d\'Ivoire'},
-  {src:'sac à main bogolan noir 1.jpg', cap:'Bogolan contemporain — Mali'},
-  {src:'Robe Kenté Royale.png',       cap:'Tissu royal Kente — Ghana'},
-  {src:'Plateau Africain DG4.jpg',    cap:'Savoir-faire d\'or — Niger'},
-  {src:'Tapis berber ancestral.png',  cap:'Paille dorée — Maroc'},
-  {src:'sac à main cuir noir 1.jpg',  cap:'Cuir d\'exception — Kenya'},
-  {src:'sac%20%C3%A0%20main%20bogolan%20noir%202.jpg', cap:'Collection capsule — Mali'},
+  {src:'Plateau Africain DG2.jpg',    cap:'Art de vivre'},
+  {src:'Masque Baoulé sculpé.png',    cap:'Argile ancestrale'},
+  {src:'sac à main bogolan noir 1.jpg', cap:'Bogolan contemporain'},
+  {src:'Robe Kenté Royale.png',       cap:'Tissu royal Kanté'},
+  {src:'Plateau Africain DG4.jpg',    cap:'Savoir-faire d\'or'},
+  {src:'Tapis berber ancestral.png',  cap:'Paille dorée'},
+  {src:'sac à main cuir noir 1.jpg',  cap:'Cuir d\'exception'},
+  {src:'sac%20%C3%A0%20main%20bogolan%20noir%202.jpg', cap:'Collection capsule'},
 ];
 let lbIdx = 0;
 
@@ -5773,6 +5815,7 @@ let shownProducts = PRODUCTS_PER_PAGE;
 
 function initCatPagination(){
   const cards = [...document.querySelectorAll('.pgrid .pc')];
+  if(!document.querySelector('.pgrid').classList.contains('sorted')) cards.sort((a,b)=>(+a.dataset.rank||0)-(+b.dataset.rank||0));
   cards.forEach((c,i)=>{ if(i >= shownProducts) c.dataset.hidden='1'; });
   updateCatVisibility();
 }
@@ -5849,7 +5892,7 @@ function useSug2(text){
 
 // Détecter le contexte de la réponse pour les suggestions suivantes
 function detectChatContext(reply){
-  if(/\b(boubou|kente|masque|robe|sac|tapis|djellaba|plateau|pièce|collection|prix|fcfa)\b/i.test(reply)) return 'produit';
+  if(/\b(boubou|kente|kant|masque|robe|sac|tapis|djellaba|plateau|pièce|collection|prix|fcfa)\b/i.test(reply)) return 'produit';
   if(/\b(commande|livraison|paiement|retour|whatsapp)\b/i.test(reply)) return 'commande';
   if(/\b(culture|musique|tradition|afrique|histoire|gastronomie|voyage)\b/i.test(reply)) return 'culture';
   if(/\b(taille|morphologie|conseil|style|cadeau|porter)\b/i.test(reply)) return 'conseil';
@@ -5860,7 +5903,7 @@ function detectChatContext(reply){
 function injectProdCard(reply, msgEl){
   const prodMap = [
     {keys:['boubou','brodé'],idx:0},{keys:['masque','baoulé'],idx:1},
-    {keys:['kente','royale'],idx:2},{keys:['parure','berbère','argent'],idx:3},
+    {keys:['kanté','royale'],idx:2},{keys:['parure','berbère','argent'],idx:3},
     {keys:['sac','maasaï','cuir'],idx:4},{keys:['tapis','berbère'],idx:5},
     {keys:['djellaba'],idx:6},{keys:['plateau','africain'],idx:7}
   ];
@@ -5932,7 +5975,8 @@ function toggleTheme(){
 }
 (function initTheme(){
   const saved = localStorage.getItem('mda-theme');
-  if(saved === 'light'){ isDark = false; document.body.classList.add('light'); document.getElementById('theme-btn').textContent='☀'; }
+  if(saved !== 'dark'){ isDark = false; document.body.classList.add('light'); document.getElementById('theme-btn').textContent='☀'; }
+  else document.body.classList.remove('light');
 })();
 
 // ─── LANGUE FR / EN ───────────────────────────────────────────────────────────
@@ -5976,7 +6020,7 @@ const translations = {
     prod_wishlist:  '♡',
     // Gallery
     gal_label:  'Galerie Artistique',
-    gal_title:  'L\'Afrique en <em>images</em>',
+    gal_title:  'Afrique en <em>Images</em>',
     // Director
     dir_label:  'Mot de la Directrice Générale',
     dir_quote:  'L\'Afrique n\'est pas seulement un continent —<br>c\'est un <em>univers de création</em>, de mémoire<br>et de beauté intemporelle.',
@@ -6759,7 +6803,7 @@ class MDADocumentEngine {
     y+=46;
 
     y=this.secTitle(doc,'Lignes de facturation',y);
-    const items=data.items||[{name:"Boubou Brode d'Or",origin:'Senegal',qty:1,price:285000},{name:'Robe Kente Royale',origin:'Ghana',qty:1,price:195000}];
+    const items=data.items||[{name:"Boubou Brode d'Or",origin:'Senegal',qty:1,price:285000},{name:'Robe Kanté Royale',origin:'Ghana',qty:1,price:195000}];
     doc.autoTable({
       startY:y+3,
       head:[['#','Designation','Origine','Categorie','Qte','Prix unit.','TVA','Total HT']],
@@ -6968,12 +7012,12 @@ class MDADocumentEngine {
     y+=28;
 
     y=this.secTitle(doc,'Ventes du jour',y);
-    const sales=data.sales||[["Boubou Brode d'Or",'Mode Homme','2','570 000 F','Livre'],['Robe Kente Royale','Mode Femme','3','585 000 F','Livre'],['Parure Berbere Argent','Accessoires','1','145 000 F','Livre'],['Masque Baoule','Artisanat','1','420 000 F','En cours'],['Sac Cuir Maasai','Accessoires','2','196 000 F','Livre']];
+    const sales=data.sales||[["Boubou Brode d'Or",'Mode Homme','2','570 000 F','Livre'],['Robe Kanté Royale','Mode Femme','3','585 000 F','Livre'],['Parure Berbere Argent','Accessoires','1','145 000 F','Livre'],['Masque Baoule','Artisanat','1','420 000 F','En cours'],['Sac Cuir Maasai','Accessoires','2','196 000 F','Livre']];
     doc.autoTable({startY:y+3,head:[['Produit','Categorie','Qte','Revenus','Statut']],body:sales,theme:'striped',headStyles:this.tableHead(),bodyStyles:this.tableBody(),alternateRowStyles:this.tableAlt(),columnStyles:{0:{cellWidth:65},1:{cellWidth:30},2:{cellWidth:12,halign:'center'},3:{cellWidth:38,halign:'right',fontStyle:'bold'},4:{cellWidth:37,halign:'center'}},margin:{left:14,right:14,bottom:38}});
     y=doc.lastAutoTable.finalY+6;
 
     y=this.secTitle(doc,'Activite clients',y);
-    const clients=data.clients||[['Koffi A.','Abidjan','Boubou Brode','285 000 F','MyNITA','Livre'],['Fatou D.','Dakar','Robe Kente x2','390 000 F','PayPal','Livre'],['Aminata S.','Niamey','Parure Berbere','145 000 F','Amana','En cours'],['Ibrahim B.','Paris','Tapis Berbere','350 000 F','Visa','Livre']];
+    const clients=data.clients||[['Koffi A.','Abidjan','Boubou Brode','285 000 F','MyNITA','Livre'],['Fatou D.','Dakar','Robe Kanté x2','390 000 F','PayPal','Livre'],['Aminata S.','Niamey','Parure Berbere','145 000 F','Amana','En cours'],['Ibrahim B.','Paris','Tapis Berbere','350 000 F','Visa','Livre']];
     doc.autoTable({startY:y+3,head:[['Client','Ville','Article','Montant','Paiement','Statut']],body:clients,theme:'plain',headStyles:this.tableHead({fillColor:this.C.noir,fontSize:7}),bodyStyles:this.tableBody({fontSize:7}),alternateRowStyles:this.tableAlt(),columnStyles:{0:{cellWidth:25},1:{cellWidth:22},2:{cellWidth:42},3:{cellWidth:35,halign:'right'},4:{cellWidth:28,halign:'center'},5:{cellWidth:30,halign:'center'}},margin:{left:14,right:14,bottom:38}});
     y=doc.lastAutoTable.finalY+6;
 
@@ -7020,7 +7064,7 @@ class MDADocumentEngine {
     y=doc.lastAutoTable.finalY+6;
 
     y=this.secTitle(doc,'Top produits semaine',y);
-    const top=[["Boubou Brode d'Or",'18 cmd','5 130 000 F','+12%'],['Robe Kente Royale','14 cmd','2 730 000 F','+5%'],['Masque Baoule','9 cmd','3 780 000 F','+19%'],['Parure Berbere Argent','11 cmd','1 595 000 F','0%']];
+    const top=[["Boubou Brode d'Or",'18 cmd','5 130 000 F','+12%'],['Robe Kanté Royale','14 cmd','2 730 000 F','+5%'],['Masque Baoule','9 cmd','3 780 000 F','+19%'],['Parure Berbere Argent','11 cmd','1 595 000 F','0%']];
     doc.autoTable({startY:y+3,head:[['Produit','Volume','Revenus','Tendance']],body:top,theme:'plain',headStyles:this.tableHead({fillColor:this.C.noir}),bodyStyles:this.tableBody(),alternateRowStyles:this.tableAlt(),columnStyles:{0:{cellWidth:80},1:{cellWidth:30,halign:'center'},2:{cellWidth:60,halign:'right',fontStyle:'bold'},3:{cellWidth:12,halign:'center'}},margin:{left:14,right:14,bottom:38}});
 
     this.ftr(doc,id,qr);
@@ -7058,7 +7102,7 @@ class MDADocumentEngine {
     y+=26;
 
     y=this.secTitle(doc,'Performance par produit',y);
-    const prods=[["Boubou Brode d'Or",'Mode Homme','47','13 395 000 F','32%','54%','+12%'],['Robe Kente Royale','Mode Femme','38','7 410 000 F','28%','30%','+5%'],['Parure Berbere Argent','Accessoires','29','4 205 000 F','35%','17%','0%'],['Masque Baoule','Artisanat','22','9 240 000 F','40%','37%','+18%'],['Sac Cuir Maasai','Accessoires','31','3 038 000 F','30%','12%','-3%'],['Tapis Berbere','Artisanat','11','3 850 000 F','38%','16%','+8%'],['Djellaba Brodee','Mode Femme','19','3 325 000 F','27%','13%','0%'],['Plateau Africain DG','Artisanat','8','5 440 000 F','45%','22%','+25%']];
+    const prods=[["Boubou Brode d'Or",'Mode Homme','47','13 395 000 F','32%','54%','+12%'],['Robe Kanté Royale','Mode Femme','38','7 410 000 F','28%','30%','+5%'],['Parure Berbere Argent','Accessoires','29','4 205 000 F','35%','17%','0%'],['Masque Baoule','Artisanat','22','9 240 000 F','40%','37%','+18%'],['Sac Cuir Maasai','Accessoires','31','3 038 000 F','30%','12%','-3%'],['Tapis Berbere','Artisanat','11','3 850 000 F','38%','16%','+8%'],['Djellaba Brodee','Mode Femme','19','3 325 000 F','27%','13%','0%'],['Plateau Africain DG','Artisanat','8','5 440 000 F','45%','22%','+25%']];
     doc.autoTable({startY:y+3,head:[['Produit','Categorie','Unites','CA','Marge','% CA','Tendance']],body:prods,theme:'striped',headStyles:this.tableHead({fillColor:this.C.noir}),bodyStyles:this.tableBody(),alternateRowStyles:this.tableAlt(),columnStyles:{0:{cellWidth:78},1:{cellWidth:40},2:{cellWidth:24,halign:'center'},3:{cellWidth:57,halign:'right',fontStyle:'bold'},4:{cellWidth:24,halign:'center'},5:{cellWidth:24,halign:'center'},6:{cellWidth:22,halign:'center'}},margin:{left:14,right:14,bottom:38}});
     y=doc.lastAutoTable.finalY+6;
 
@@ -7207,7 +7251,7 @@ class MDADocumentEngine {
     y+=15;
 
     y=this.secTitle(doc,'Catalogue complet -- Performances',y);
-    doc.autoTable({startY:y+3,head:[['Produit','Origine','Categorie','Prix','Unites','CA','Marge','Score','Tendance']],body:[["Boubou Brode d'Or",'Senegal','Mode Homme','285 000 F','47','13 395 000 F','32%','5/5','+12%'],['Masque Baoule',"Cote d'Ivoire",'Artisanat','420 000 F','22','9 240 000 F','40%','5/5','+18%'],['Robe Kente Royale','Ghana','Mode Femme','195 000 F','38','7 410 000 F','28%','4/5','+5%'],['Tapis Berbere','Maroc','Artisanat','350 000 F','11','3 850 000 F','38%','4/5','+8%'],['Plateau Africain DG','Niger','Artisanat','680 000 F','8','5 440 000 F','45%','5/5','+25%'],['Parure Berbere Argent','Maroc','Accessoires','145 000 F','29','4 205 000 F','35%','3/5','0%'],['Djellaba Brodee','Tunisie','Mode Femme','175 000 F','19','3 325 000 F','27%','3/5','0%'],['Sac Cuir Maasai','Kenya','Accessoires','98 000 F','31','3 038 000 F','30%','3/5','-3%']],theme:'striped',headStyles:this.tableHead({fillColor:this.C.noir,fontSize:7}),bodyStyles:this.tableBody({fontSize:7.2}),alternateRowStyles:this.tableAlt(),columnStyles:{0:{cellWidth:63},1:{cellWidth:28},2:{cellWidth:30},3:{cellWidth:30,halign:'right'},4:{cellWidth:20,halign:'center'},5:{cellWidth:42,halign:'right',fontStyle:'bold'},6:{cellWidth:20,halign:'center'},7:{cellWidth:18,halign:'center'},8:{cellWidth:18,halign:'center'}},margin:{left:14,right:14,bottom:38}});
+    doc.autoTable({startY:y+3,head:[['Produit','Origine','Categorie','Prix','Unites','CA','Marge','Score','Tendance']],body:[["Boubou Brode d'Or",'Senegal','Mode Homme','285 000 F','47','13 395 000 F','32%','5/5','+12%'],['Masque Baoule',"Cote d'Ivoire",'Artisanat','420 000 F','22','9 240 000 F','40%','5/5','+18%'],['Robe Kanté Royale','Ghana','Mode Femme','195 000 F','38','7 410 000 F','28%','4/5','+5%'],['Tapis Berbere','Maroc','Artisanat','350 000 F','11','3 850 000 F','38%','4/5','+8%'],['Plateau Africain DG','Niger','Artisanat','680 000 F','8','5 440 000 F','45%','5/5','+25%'],['Parure Berbere Argent','Maroc','Accessoires','145 000 F','29','4 205 000 F','35%','3/5','0%'],['Djellaba Brodee','Tunisie','Mode Femme','175 000 F','19','3 325 000 F','27%','3/5','0%'],['Sac Cuir Maasai','Kenya','Accessoires','98 000 F','31','3 038 000 F','30%','3/5','-3%']],theme:'striped',headStyles:this.tableHead({fillColor:this.C.noir,fontSize:7}),bodyStyles:this.tableBody({fontSize:7.2}),alternateRowStyles:this.tableAlt(),columnStyles:{0:{cellWidth:63},1:{cellWidth:28},2:{cellWidth:30},3:{cellWidth:30,halign:'right'},4:{cellWidth:20,halign:'center'},5:{cellWidth:42,halign:'right',fontStyle:'bold'},6:{cellWidth:20,halign:'center'},7:{cellWidth:18,halign:'center'},8:{cellWidth:18,halign:'center'}},margin:{left:14,right:14,bottom:38}});
     y=doc.lastAutoTable.finalY+6;
 
     y=this.secTitle(doc,'Recommandations strategiques',y);
@@ -7298,7 +7342,7 @@ function switchDocsTab(btn,sec){
 // ── Client doc generators ─────────────────────────────────────────────────────
 function getDemoOrderData(){
   const ordItems=cartItems.length?cartItems.map(ci=>({
-    name:prods[ci.idx].n+(ci.size?` — Taille ${ci.size}`:''),origin:prods[ci.idx].o.split(',')[1]?.trim()||'Afrique',
+    name:prods[ci.idx].n+(ci.size?` — Taille ${ci.size}`:''),origin:'Afrique',
     qty:ci.qty,price:parseInt(prods[ci.idx].p.replace(/\s/g,'').replace('FCFA',''))
   })):[{name:"Boubou Brodé d'Or",origin:'Sénégal',qty:1,price:285000},{name:'Parure Berbère Argent',origin:'Maroc',qty:1,price:145000}];
   const sub=ordItems.reduce((s,i)=>s+i.price*i.qty,0);
@@ -8057,7 +8101,7 @@ function saveReviews(idx, arr){ try{ localStorage.setItem('mda_rev_'+idx, JSON.s
 const DEMO_REVIEWS = [
   [{name:'Mariama K.',rating:5,text:'Pièce absolument majestueuse, les broderies sont d\'une finesse rare.',date:'12 jan. 2025'}],
   [{name:'Kofi A.',rating:5,text:'Sculpture d\'une beauté saisissante. Livraison soignée, emballage luxueux.',date:'3 fév. 2025'}],
-  [{name:'Adjoa B.',rating:5,text:'Le tissu kente est authentique, les couleurs sont éclatantes. Magnifique.',date:'28 jan. 2025'}],
+  [{name:'Adjoa B.',rating:5,text:'Le tissu kanté est authentique, les couleurs sont éclatantes. Magnifique.',date:'28 jan. 2025'}],
   [{name:'Fatou S.',rating:5,text:'Parure somptueuse, l\'argent est d\'une qualité exceptionnelle.',date:'15 fév. 2025'}],
   [{name:'Amina D.',rating:4,text:'Très beau sac, cuir souple et robuste. Légèrement plus grand qu\'attendu.',date:'20 jan. 2025'}],
   [{name:'Khadija M.',rating:5,text:'Tapis extraordinaire, les couleurs végétales ont une chaleur incomparable.',date:'5 mars 2025'}],
@@ -8261,16 +8305,17 @@ document.addEventListener('DOMContentLoaded', updateOrdersBadge);
 const articles = [
   {
     tag:'Tissage', date:'Août 2025', read:'5 min',
-    title:"L'art du Kente : quand le tissu parle pour le roi",
+    title:"L'art du Kanté : quand le tissu parle pour le roi",
     content:`
       <p style="color:var(--or);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1.5rem">Tissage · Août 2025 · 5 min de lecture</p>
-      <h2 style="font-family:var(--fd);font-size:2rem;font-style:italic;color:var(--ivoire);margin-bottom:1.4rem;line-height:1.2">L'art du Kente : quand le tissu parle pour le roi</h2>
-      <p style="line-height:1.9;font-size:.82rem;color:rgba(250,246,240,.65);margin-bottom:1.2rem">Au cœur de l'atelier de <strong style="color:var(--ivoire)">Kwame Osei</strong> à Accra, le métier à tisser claque comme un battement de cœur. Les doigts de l'artisan glissent entre les fils de soie et de coton avec une précision que quarante années de pratique ont rendue instinctive. Il tisse du kente — le tissu royal des Ashanti du Ghana.</p>
-      <p style="line-height:1.9;font-size:.82rem;color:rgba(250,246,240,.65);margin-bottom:1.2rem">Le kente n'est pas un tissu ordinaire. Chaque motif, chaque combinaison de couleurs constitue un message codé, lisible par ceux qui en connaissent la grammaire. L'or symbolise la royauté et la richesse ; le vert, la croissance et le renouveau ; le rouge, le sang versé pour la patrie. Une robe kente portée par un Ashanti raconte son histoire, sa lignée, le rang de sa famille.</p>
-      <p style="font-family:var(--fd);font-size:1.15rem;font-style:italic;color:var(--or);border-left:3px solid var(--or);padding-left:1.2rem;margin:1.8rem 0;line-height:1.6">"Chaque bande que je tisse est une phrase. Une robe kente complète est un poème."<br><span style="font-size:.65rem;color:rgba(201,169,110,.6)">— Kwame Osei, maître tisserand, Accra</span></p>
+      <h2 style="font-family:var(--fd);font-size:2rem;font-style:italic;color:var(--ivoire);margin-bottom:1.4rem;line-height:1.2">L'art du Kanté : quand le tissu parle pour le roi</h2>
+      <p style="line-height:1.9;font-size:.82rem;color:rgba(250,246,240,.65);margin-bottom:1.2rem">Au cœur de l'atelier de <strong style="color:var(--ivoire)">Kwame Osei</strong> à Accra, le métier à tisser claque comme un battement de cœur. Les doigts de l'artisan glissent entre les fils de soie et de coton avec une précision que quarante années de pratique ont rendue instinctive. Il tisse du kanté — le tissu royal des Ashanti du Ghana.</p>
+      <p style="line-height:1.9;font-size:.82rem;color:rgba(250,246,240,.65);margin-bottom:1.2rem">Le kanté n'est pas un tissu ordinaire. Chaque motif, chaque combinaison de couleurs constitue un message codé, lisible par ceux qui en connaissent la grammaire. L'or symbolise la royauté et la richesse ; le vert, la croissance et le renouveau ; le rouge, le sang versé pour la patrie. Une robe kanté portée par un Ashanti raconte son histoire, sa lignée, le rang de sa famille.</p>
+      <p style="font-family:var(--fd);font-size:1.15rem;font-style:italic;color:var(--or);border-left:3px solid var(--or);padding-left:1.2rem;margin:1.8rem 0;line-height:1.6">"Chaque bande que je tisse est une phrase. Une robe kanté complète est un poème."<br><span style="font-size:.65rem;color:rgba(201,169,110,.6)">— Kwame Osei, maître tisserand, Accra</span></p>
       <p style="line-height:1.9;font-size:.82rem;color:rgba(250,246,240,.65);margin-bottom:1.2rem">Le processus de fabrication est fascinant dans sa complexité. Le tisserand commence par créer des bandes étroites d'environ dix centimètres de large sur son métier traditionnel — un kete. Ces bandes, parfois plusieurs dizaines, sont ensuite cousues bord à bord pour former la pièce finale. Le motif ne peut jamais être reproduit à l'identique d'une bande à l'autre sans l'expertise acquise sur des décennies.</p>
-      <p style="line-height:1.9;font-size:.82rem;color:rgba(250,246,240,.65);margin-bottom:1.2rem">Longtemps réservé à la cour des Asantehene — les rois Ashanti — le kente s'est progressivement démocratisé, tout en conservant son aura de prestige. Aujourd'hui, une robe kente de qualité peut prendre plusieurs semaines à réaliser et vaut son pesant de savoir-faire transmis de génération en génération.</p>
-      <p style="line-height:1.9;font-size:.82rem;color:rgba(250,246,240,.65)">Chez Mémoire d'Afrique, notre <em style="color:var(--ivoire)">Robe Kente Royale</em> est tissée par Kwame Osei lui-même, selon les motifs exclusifs du royaume Ashanti. Chaque pièce est unique, numérotée, et accompagnée de son certificat d'authenticité.</p>
+      <p style="line-height:1.9;font-size:.82rem;color:rgba(250,246,240,.65);margin-bottom:1.2rem">Longtemps réservé à la cour des Asantehene — les rois Ashanti — le kanté s'est progressivement démocratisé, tout en conservant son aura de prestige. Aujourd'hui, une robe kanté de qualité peut prendre plusieurs semaines à réaliser et vaut son pesant de savoir-faire transmis de génération en génération.</p>
+      <p style="line-height:1.9;font-size:.82rem;color:rgba(250,246,240,.65)">Porter le kanté n'est plus un privilège de souverain. Nous pensons notre maison pour celles et ceux qui travaillent, élèvent leur famille et veulent s'offrir une belle pièce, faite pour durer. Un achat réfléchi, en confiance : une matière clairement indiquée, un artisan identifié, un prix affiché et un certificat d'authenticité.</p>
+      <p style="line-height:1.9;font-size:.82rem;color:rgba(250,246,240,.65)">Chez Mémoire d'Afrique, notre <em style="color:var(--ivoire)">Robe Kanté Royale</em> est tissée par Kwame Osei lui-même, selon les motifs exclusifs du royaume Ashanti. Chaque pièce est unique, numérotée, et accompagnée de son certificat d'authenticité.</p>
     `
   },
   {
